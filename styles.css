@@ -194,7 +194,10 @@ h1 {
 
 .paper summary .paper-revision {
   color: #000;
-  font-weight: 700;
+}
+
+.paper-revision strong {
+  font-style: italic;
 }
 
 .paper summary .status {

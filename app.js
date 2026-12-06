@@ -327,7 +327,14 @@ function paperItem(paper, sectionName) {
   head.append(title);
 
   if (paper.revision) {
-    head.append(el("p", "paper-revision", paper.revision));
+    const revision = el("p", "paper-revision");
+    const prefix = "R&R at ";
+    if (paper.revision.startsWith(prefix)) {
+      revision.append(prefix, el("strong", null, paper.revision.slice(prefix.length)));
+    } else {
+      revision.textContent = paper.revision;
+    }
+    head.append(revision);
   }
 
   const status = el("p", "status");
