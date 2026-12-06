@@ -330,10 +330,17 @@ function paperItem(paper, sectionName) {
     head.append(el("p", "paper-revision", paper.revision));
   }
 
-  head.append(
-    el("p", null, paper.byline),
-    el("p", "status", paper.status)
-  );
+  const status = el("p", "status");
+  if (sectionName === "published" && paper.status) {
+    const [, journal, details] =
+      paper.status.match(/^(.*?)(, forthcoming| \d+(?:\(\d+\))?, .+)$/i) ||
+      [null, paper.status, ""];
+    status.append(el("strong", null, journal), details);
+  } else {
+    status.textContent = paper.status;
+  }
+
+  head.append(el("p", null, paper.byline), status);
 
   const toggle = el("span");
 
