@@ -188,6 +188,15 @@ h1 {
   line-height: 1.4;
 }
 
+.paper-label {
+  color: #b91c1c;
+}
+
+.paper summary .paper-revision {
+  color: #000;
+  font-weight: 700;
+}
+
 .paper summary .status {
   font-style: italic;
 }
@@ -424,10 +433,4 @@ a:hover {
   html {
     scroll-behavior: auto;
   }
-}
-
-.paper-revision {
-  color: #2457A7;
-  font-size: 0.80em;
-  font-weight: normal;
 }

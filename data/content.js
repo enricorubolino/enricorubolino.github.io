@@ -88,14 +88,16 @@ window.SITE_CONTENT = {
       ]
     },
     {
-      "title": "How Taxing Bachelors Empowered Italian Women",
+      "title": "Taxing Bachelors: Marriage Market Incentives and Household Specialization",
+      "label": "REVISED",
       "byline": "Enrico Rubolino",
       "status": "CESifo Working Paper 11998",
-      "description": "Italy’s fascist-era bachelor tax shifted bargaining power and domestic work within marriage. The effects persisted across generations.",
+      "description": "I use marriage records and household surveys to study how Fascist Italy’s bachelor tax shaped who married whom and how couples divided housework. Exposed couples were closer in age, and wives in these marriages did a smaller share of housework and were less likely to leave paid work for family reasons.",
       "paper": "https://drive.google.com/file/d/12gFI3ATuayrtxSI2Xvk37iNmIp1D97QG/view?usp=drive_link",
     },
       {
       "title": "Family Gender Cultures: Intergenerational Transmission and Malleability of Domestic Roles",
+      "label": "NEW",
       "byline": "Enrico Rubolino & Gabriela Terra",
       "status": "",
       "description": "This paper shows that gender inequality starts at home: daughters take on disproportionate housework from adolescence, but these family gender roles weaken when mothers’ labor market opportunities improve.",

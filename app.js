@@ -319,19 +319,21 @@ function paperItem(paper, sectionName) {
   const summary = el("summary");
   const head = el("div");
 
-const title = el("h3", null, paper.title);
+  const title = el("h3");
+  if (sectionName === "working" && ["NEW", "REVISED"].includes(paper.label)) {
+    title.append(el("span", "paper-label", `[${paper.label}]`), " ");
+  }
+  title.append(paper.title);
+  head.append(title);
 
-if (paper.revision) {
-  title.append(
-    el("span", "paper-revision", ` (${paper.revision})`)
+  if (paper.revision) {
+    head.append(el("p", "paper-revision", paper.revision));
+  }
+
+  head.append(
+    el("p", null, paper.byline),
+    el("p", "status", paper.status)
   );
-}
-
-head.append(
-  title,
-  el("p", null, paper.byline),
-  el("p", "status", paper.status)
-);
 
   const toggle = el("span");
 
