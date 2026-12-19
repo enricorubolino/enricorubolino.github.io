@@ -91,8 +91,8 @@ window.SITE_CONTENT = {
       "title": "Taxing Bachelors: Marriage Market Incentives and Household Specialization",
       "label": "REVISED",
       "byline": "Enrico Rubolino",
-      "status": "CESifo Working Paper 11998",
-      "description": "I use marriage records and household surveys to study how Fascist Italy’s bachelor tax shaped who married whom and how couples divided housework. Exposed couples were closer in age, and wives in these marriages did a smaller share of housework and were less likely to leave paid work for family reasons.",
+      "status": "IZA Discussion Paper No. 19181 · Rockwool Foundation Working Paper 333/26",
+      "description": "The Fascist Italy’s bachelor tax shaped who married whom and how couples divided housework.",
       "paper": "https://drive.google.com/file/d/12gFI3ATuayrtxSI2Xvk37iNmIp1D97QG/view?usp=drive_link",
     },
       {
