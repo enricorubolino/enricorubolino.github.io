@@ -320,7 +320,7 @@ function paperItem(paper, sectionName) {
   const head = el("div");
 
   const title = el("h3");
-  if (sectionName === "working" && ["NEW", "REVISED"].includes(paper.label)) {
+  if (sectionName === "working" && ["New", "Revised"].includes(paper.label)) {
     title.append(el("span", "paper-label", `[${paper.label}]`), " ");
   }
   title.append(paper.title);

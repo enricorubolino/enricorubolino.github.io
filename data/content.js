@@ -41,6 +41,7 @@ window.SITE_CONTENT = {
 },
     {
       "title": "Growing the Civic Mind: Civic Education, Civic Behavior, and Political Institutions",
+      "label": "Revised",
       "byline": "Enrico Rubolino",
       "status": "CESifo Working Paper 12575 · Rockwool Foundation Working Paper 096/26",
       "description": "I study a large-scale civic education program in Italian schools. Exposure improves rule compliance and civic behavior, and later raises voter turnout and support for redistribution.",
@@ -89,7 +90,7 @@ window.SITE_CONTENT = {
     },
     {
       "title": "Taxing Bachelors: Marriage Market Incentives and Household Specialization",
-      "label": "REVISED",
+      "label": "Revised",
       "byline": "Enrico Rubolino",
       "status": "IZA Discussion Paper No. 19181 · Rockwool Foundation Working Paper 333/26",
       "description": "The Fascist Italy’s bachelor tax shaped who married whom and how couples divided housework.",
@@ -97,7 +98,7 @@ window.SITE_CONTENT = {
     },
       {
       "title": "Family Gender Cultures: Intergenerational Transmission and Malleability of Domestic Roles",
-      "label": "NEW",
+      "label": "New",
       "byline": "Enrico Rubolino & Gabriela Terra",
       "status": "",
       "description": "This paper shows that gender inequality starts at home: daughters take on disproportionate housework from adolescence, but these family gender roles weaken when mothers’ labor market opportunities improve.",
