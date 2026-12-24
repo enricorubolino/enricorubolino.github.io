@@ -80,12 +80,12 @@ header.firstChild.className = "name";
 const nav = el("nav");
 
 [
-  ["Working papers", "#working", "working_papers"],
   [
     "Published and forthcoming articles",
     "#published",
     "published_articles"
   ],
+  ["Working papers", "#working", "working_papers"],
   ["Book chapters", "#books", "book_chapters"],
   ["Research in progress", "#wip", "research_in_progress"],
   ["Research funding", "#funding", "research_funding"],
@@ -441,15 +441,15 @@ function papers(id, title, items, note) {
 }
 
 papers(
-  "working",
-  "Working papers",
-  d.workingPapers
-);
-
-papers(
   "published",
   "Published and forthcoming articles",
   d.publishedPapers
+);
+
+papers(
+  "working",
+  "Working papers",
+  d.workingPapers
 );
 
 papers(
